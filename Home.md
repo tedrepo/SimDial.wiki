@@ -105,3 +105,7 @@ Owner
 zengbin93 commented 18 days ago
 工具 & 系统
 DialogFlow
+论文 | 自然语言处理顶会ACL 2018该关注什么？蚂蚁金服专家告诉你 http://www.sohu.com/a/244543352_99940985
+ACL 2018最新论文归类（最全最细）分享 https://www.daizitouxiang.com/75/59696.html原
+ACL 2018 Accepted Papers About Dialogue Systems https://blog.csdn.net/devenlau/article/details/81138090
+ACL 2017 录用论文整理（长文）http://ju.outofmemory.cn/entry/326011
