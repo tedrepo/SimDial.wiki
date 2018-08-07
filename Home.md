@@ -1,3 +1,24 @@
+1
+10 9 zengbin93/blog
+ Code  Issues 41  Pull requests 0  Projects 0  Wiki  Insights
+笔记 - NLP - Dialogue System #9
+ Open	zengbin93 opened this issue on 25 Apr · 4 comments Comments
+Assignees
+No one assigned
+Labels
+NLP
+笔记
+Projects
+None yet
+Milestone
+No milestone
+Notifications
+You’re not receiving notifications from this thread.
+1 participant
+@zengbin93
+@zengbin93
+Owner
+zengbin93 commented on 25 Apr
 对话系统是一个可以与人进行交流的机器人，关于对话系统的详细介绍，请查看Wiki。
 
  @zengbin93
