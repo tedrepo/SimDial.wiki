@@ -16,6 +16,7 @@
     2. Sys act slot encoding
 
 三、Interact feature
+
     1. 系统追踪的槽位哪些与用户的槽位不同的encoding
     2. 系统追踪的goal 与 user的goal是否不同
     3. 用户改变约束值的编码
