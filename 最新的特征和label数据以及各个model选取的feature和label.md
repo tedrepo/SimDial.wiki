@@ -35,8 +35,102 @@
 
 
 
+五、 三个模型各自选取的特征和label
+
 1. 状态追踪的特征和label
+ 选取的特征
+   user side feature
+
+     1.  utt encoding
+     2.  goals encoding 当前选取了哪几个goal slot
+     3.  cur_goal encoding 当前轮的goal slot 的编码
+     4.  cur meted goal 当前已经完成的goal
+     5.  user act slot 当前用户的act slot 编码
+     6.  cur emited slot 当前已经输出的slot 编码
+     7.  cur ignore usr slot 当前可以ignore的slot
+
+   sys side feature
+
+	1. utt encoding
+        2. sys act slot encoding
+
+   interact encoding
+
+       1. 系统追踪的槽位哪些与用户的槽位不同
+       2. 系统追踪的goal 哪些与用户的goal不同
+       3. 用户改变了约束值的槽位
+       4. 用户是否使用 yes or no 方式回答
+       5. goal 是否change了
+       6. 当前轮是否结束
+
+ 选取的label
+
+      State tracker label
+
+       1.1 当前已经完成的goal的编码
+       1.2 当前已经输出的slot的编码
+
 
 2. goal policy 的特征和label
+   选取的特征
+
+   user side feature
+
+     1.  utt encoding
+     2.  goals encoding 当前选取了哪几个goal slot
+     3.  cur_goal encoding 当前轮的goal slot 的编码
+     4.  cur meted goal 当前已经完成的goal
+     5.  user act slot 当前用户的act slot 编码
+     6.  cur emited slot 当前已经输出的slot 编码
+     7.  cur ignore usr slot 当前可以ignore的slot
+
+   sys side feature
+
+       1. utt encoding
+       2. sys act slot encoding
+
+   interact encoding
+
+       1. 系统追踪的槽位哪些与用户的槽位不同
+       2. 系统追踪的goal 哪些与用户的goal不同
+       3. 用户改变了约束值的槽位
+       4. 用户是否使用 yes or no 方式回答
+       5. goal 是否change了
+       6. 当前轮是否结束
+
+ 选取的label
+
+       Goal change label
+
+	当前 goal 是否改变了
 
 3. act slot 的特征和label
+   选取的特征
+   user side feature
+
+     1.  utt encoding
+     2.  goals encoding 当前选取了哪几个goal slot
+     3.  cur_goal encoding 当前轮的goal slot 的编码
+     4.  cur meted goal 当前已经完成的goal
+     5. user act slot 当前用户的act slot 编码
+     6. cur emited slot 当前已经输出的slot 编码
+     7 cur ignore usr slot 当前可以ignore的slot
+
+   sys side feature
+
+       1. utt encoding
+       2. sys act slot encoding
+
+   interact encoding
+
+       1. 系统追踪的槽位哪些与用户的槽位不同
+       2. 系统追踪的goal 哪些与用户的goal不同
+       3. 用户改变了约束值的槽位
+       4. 用户是否使用 yes or no 方式回答
+       5. goal 是否change了
+       6. 当前轮是否结束
+
+ 选取的label
+      user act slot
+
+	当前轮用户的act slot
