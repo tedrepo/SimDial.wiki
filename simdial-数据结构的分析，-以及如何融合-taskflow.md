@@ -146,6 +146,143 @@ channel 部分
 
 
 NLG 类部分
+nlg 部分包含的类有:  1. AbstractNlg nlg的抽象类 2. Syscommon Nlg 系统common类， 保存了sys nlg 的模板
+    3. SysNlg  根据 系统动作 匹配模板  4. UserNlg 根据用户 action 列表使用你人化的方式拼接各个action对应的模板
+    
+1. AbstractNlg  nlg 的抽象类
+       nlg 持有的 数据类型为: 
+          1. domain 对话领域的ontology 信息 
+          2. complexity 复杂度控制信息
+
+      对外的函数接口：
+          1. generate_sent()
+              自然语句生成函数,根据 action 列表 ，生成 一句query
+          2. sample() 在一些example中随机的选择一个样本
+
+2. SysCommonNlg
+      系统nlg 的模板类
+           定义了一个 action 组合到 对话模板的一个字典 ，这些action 一般是不带有槽位的，和没有曹值的
+
+3. SysNlg:
+      系统 agent 的sysnlg 类
+      使用 ongology 和 template 来生成自然语言
+     对外的接口函数
+     gnerate_sent(action, domain, templates)
+         遍历 每一个action
+             如果当前的action是 SystemAct.GREET
+                 如果定义了domain
+                      则追加上领域问候
+                 否则 从 系统 common 模板中采样出一个 语句
+            如果 系统动作是 SystemAct.QUERY：
+                 从 动作列表中取出
+                    1. 所有的用户约束槽位值
+                    2. 系统目标槽位
+                 从中收集信息生成查询语句 以json的格式dump成字符串
+            如果当前的动作是 INFORM
+                 遍历从action 参数中取出 （槽位类型 槽位追踪值 槽位期望值）的列表
+                     如果期望槽位值存在
+                          查询出的槽位值和期望槽位值相同， 那么添加前缀 是的， 否则添加前缀 不是
+                     将前缀与槽位采样出来的request 进行拼接
+                     将 action的参数该为 gaol的追踪值的字典
+                 将拼接结果添加到 nlg 回复列表中
+            如果当前的系统动作是 SystemAct.REQUEST
+                 从参数列表中取出 slot type
+                 如果 槽位类型为 core.BaseUsrSlot.NEED, core.BaseUsrSlot.HAPPY
+                        则从common 模板中采样话术
+                 否则从domain中取出对应的slot类实体， 在它的request列表中采样 request 话术
+                 追加到自然语言回复列表中
+           如果当前的动作为 SystemAct.EXPLICIT_CONFIRM：
+                 从action 参数中取出 slot type 和 slot val
+                 如果slot value 为空：
+                     认为 该slot为dont care
+                     将 action的参数 的slotval改为 dontcare
+                 否则
+                     询问用户是否是当前追踪的曹值   Do you mean %s?" % slot.vocabulary[slot_val]
+                     将参数改为当前追踪的曹值 
+           如果当前的动作为 SystemAct.IMPLICIT_CONFIRM：
+                取出 slot_type slot_val
+                如果追踪的slot val 为空
+                     处理方法同上
+                否则：
+                     告诉用户 自己相信当前询问到的曹值是 当前追踪到的曹值 "我相信你说的是 %s." % slot.vocabulary[slot_val]
+                     将 action 的参数中的 slot value从value idx 改为对应的曹值： a_copy.parameters[0] = (slot_type, slot.vocabulary[slot_val])
+          如果不是上面的所有 action：
+               从 common 中 采样出对应的无槽 模板句子
+          将更新后的action 添加到lexicalized_actions
+
+       返回 str_action, 和 lexicalized_actions
+
+4. UserNlg:
+     遍历生成的user action列表
+          如果当前的act 为 UserAct.KB_RETURN:
+              从action 参数中取出 sys_goals
+              为 每个sys goal 将 slot value 的idx 换成 数据库存储的 slot value
+          将 goal slots 字典以 json的形式返回
+         
+          如果当前的用户动作是 UserAct.GREET
+                就从候选的问候模板中采样出问候语句
+  
+          如果当前 用户动作是 UserAct.GOODBYE：
+                就从告别模板中采样一个告别语句
+
+          如果当前的用户动作是 UserAct.REQUEST：
+                从action的参数中提取出slot type
+                从domain中采样出当前对应的系统 goal slot对象
+                从goal slot 对应的模板中采样出一个request 语句
+          如果当前用用户动作是 UserAct.INFORM：
+                首先取出用户动作的最后一个参数， 判断当前的动作是否带有 self correct
+                从参数中取出 slot type， slot val
+                从ontology 中取出对应的 slot 对象
+                
+                定义一个 根据slot value 生成utt的函数
+                      如果 slot value 是None
+                            就采样一个可忽略的回复
+                      否则
+                           从slot 对象中采样一个 inform query 将值填充进去
+
+                如果action 带有用户自身纠正的参数
+                      就从target value 中采样出一个错误的value
+                      使用上面定义的函数返回一个错误值的用户slot语句
+                      使用上面定义的函数返回一个正确值的用户slot语句
+                      从自纠正连接话术模板中采样一个连接语句， 将上面两个语句进行拼装
+                否则
+                   使用上面定义的函数返回一个正确值的用户slot语句，填到 返回话术list中
+          如果 用户的动作是  UserAct.CHAT 
+                采样一个闲聊话术填充到 返回话术list中
+          如果 用户的动作是  UserAct.YN_QUESTION：
+                从 动作参数中取出 slot_type, 和 期望的goal value的index
+                从domain中取出 对应的target slot 对象
+                从target slot 对象的字典中采样出期望value
+                从 target slot 对象的yn query 并将期望值填充进去
+
+          如果用户的动作是 UserAct.CONFIRM:
+                就从确认话术中采样一个确认话术
+
+          如果用户的动作是 UserAct.DISCONFIRM:
+                就从否认话术中采样一个否认话术
+
+          如果用户的动作是 UserAct.SATISFY：
+                从 满意话术中采样一个 满意话术
+         
+          如果用户的动作是  UserAct.MORE_REQUEST：
+                从 更多问题话术中采样一个 更多问题话术
+
+          如果用户的动作是 NEW_SEARCH:
+                从 再查询话术中采样一个 再查询话术
+
+          否则返回
+                        
+                
+                
+
+
+                
+                 
+            
+                 
+
+              
+
 
 
 
