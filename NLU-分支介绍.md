@@ -4,3 +4,45 @@
  
          https://github.com/zxsted/ChatterBot/blob/master/chatterbot/response_selection.py
 
+3. 百度学院介绍的 units dm kit 的视频教程: http://bit.baidu.com/course/detail/id/363/by/2/column/127.html
+
+4. DM kit 示例场景 https://github.com/baidu/unit-dmkit/blob/master/docs/demo_skills.md
+
+5. DM kit 快速上手 https://github.com/baidu/unit-dmkit/blob/master/docs/tutorial.md#%E6%8A%80%E8%83%BD%E9%85%8D%E7%BD%AE
+
+6. us kit https://github.com/baidu/unit-uskit
+
+7. us kit 含有的模块 ：a. 表达式引擎：负责表达式的解析和执行求值   b. 后端服务管理引擎：负责后端服务的接入、请求构造和结果解析抽取等策略的管理   c. 排序策略管理引擎：负责技能的排序规则的管理，用于多技能的排序  d. 对话流程管理引擎：负责对话中控流程的策略的管理，用于定义机器人中控的逻辑执行流程：包括调用后端服务引擎召回技能(recall)、调用排序引擎进行技能排序(rank)、结果选择和输出等
+
+8. 办事引导系统：基于百度unit实现多轮会话  (含有引导话术到引导意图的的映射例子) ：  https://ai.baidu.com/forum/topic/show/940959
+
+9. dm kit 视频例子： https://ai.baidu.com/unit/v2#/dmKit
+
+10. 长query导航场景的实现思路
+
+ 1\ 在导航场景中其意图是要寻找一条导航的路线，句子中涉及的关键信息包括两类：一类是重要的地点信息（POI，point of interest），另一类是路线的附加属性。
+
+以上面句子为例，POI信息包括起点（三里图的团结湖地铁站）、途经点（望京的家乐福、南锣鼓巷）和终点（家）,附加属性包括红绿灯少、不拥堵和时间快，识别得到这些信息，就可以满足导航场景下的需求，达到理解句子的目的。
+  
+ 2、UNIT提供了无序模板匹配技术，可以将关键信息作为核心，无序匹配关键信息的片段，实现对句子的处理和理解。
+
+同样以上面句子为例，起点的信息片段为“从POI出发”，途经点的信息片段为“先去POI”和“然后去POI”，而终点的信息片段为“最后回POI”，附加属性的信息片段即为其本身。在UNIT平台，POI复用系统地理位置词槽，同时利用无序模板匹配信息片段，即可得到关键POI信息和附加属性信息，满足导航场景下的需求。 
+
+
+导航中包含的四个模板片段分别为：
+
+1.[D:kw_after_go] [D:user_pass_by]——途径某地的说法
+
+2. [D:kw_navigation] [D:user_destination]——导航到目的地的各种说法
+
+3. [D:kw_start_prefix] [D:user_start] [D:kw_start_suffix]——出发地的各种说法
+
+4. [D:kw_multi_node] [D:user_pass_by]——途径多个地方的说法
+
+l  模板片段顺序：标记为0，表示为无序模板
+
+l  阈值：设置为0.7，表示识别的内容占query的长度的70%+，则命中该模板
+
+l  模板片段无须匹配：所有片段都标注为“否”，表示用户query中只要包含其中一个片段且阈值大于0.7，则命中该模板
+
+这样，用户各种导航需求都可以用以上一条训练数据实现了。即使是超长query，也能准确解析识别。
