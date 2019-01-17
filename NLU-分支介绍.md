@@ -56,3 +56,7 @@ l  模板片段无须匹配：所有片段都标注为“否”，表示用户qu
 
 
 14. unit2.0  案例 https://ai.baidu.com/docs#/UNIT-v2-sample/top
+
+15 人工智能：将客户体验和数据分析推向新的水平 https://baijiahao.baidu.com/s?id=1578879131907218173&wfr=spider&for=pc
+
+16 茹来 https://rul.ai/
