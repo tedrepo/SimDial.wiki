@@ -72,4 +72,20 @@ l  模板片段无须匹配：所有片段都标注为“否”，表示用户qu
 
 21 基于rasa的对话系统搭建 http://ezingsoft.com/post/5ac4b712614b4829ff370256
 
+22 对话系统采坑记 ： https://www.jianshu.com/u/4b912e917c2e
+
+23. rasa_chatbot_cn : https://github.com/GaoQ1/rasa_chatbot_cn
+
+24. Rasa_NLU 源码分析  https://www.jianshu.com/p/e00cc62ea67a
+
+25. 基于rasa_nlu 模块的多意图识别 https://www.jianshu.com/p/b47f9147c96a    https://github.com/RasaHQ/tutorial-tf-pipeline
+
+26.  多标签分类策略 https://www.jianshu.com/p/d0915293bed8
+
+27. How to handle multiple intents per input using Rasa NLU TensorFlow pipeline   http://blog.rasa.com/how-to-handle-multiple-intents-per-input-using-rasa-nlu-tensorflow-pipeline/
+
+28. rasa doc  https://rasa.com/docs/nlu/0.13.7/choosing_pipeline/
+
+29. 使用 Rasa 构建天气查询机器人 https://www.jianshu.com/p/2efe23cf3712
+
 
