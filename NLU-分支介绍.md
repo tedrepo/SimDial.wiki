@@ -60,3 +60,16 @@ l  模板片段无须匹配：所有片段都标注为“否”，表示用户qu
 15 人工智能：将客户体验和数据分析推向新的水平 https://baijiahao.baidu.com/s?id=1578879131907218173&wfr=spider&for=pc
 
 16 茹来 https://rul.ai/
+
+
+17 基于rasa的对话系统搭建 (上)： https://www.jianshu.com/p/7f8ca4ac16e7
+
+18 基于rasa的对话系统搭建 (下)： https://www.jianshu.com/p/515385a7c7f0
+
+19 Rasa Core源码之Policy训练 https://www.jianshu.com/p/52c13eb39ab5
+
+20 基于rasa-nlu和rasa-core 搭建的对话系统demo   https://github.com/tedrepo/rasa_chatbot_cn
+
+21 基于rasa的对话系统搭建 http://ezingsoft.com/post/5ac4b712614b4829ff370256
+
+
