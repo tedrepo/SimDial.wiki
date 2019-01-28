@@ -90,6 +90,8 @@ l  模板片段无须匹配：所有片段都标注为“否”，表示用户qu
 
 30 blue 计算方法:  https://github.com/bzantium/Natural-Language-Processing-with-TensorFlow/blob/master/ch10/bleu_score_example.ipynb
 
+31 标注工具 介绍 https://github.com/mingx9527/Data_Label_Tools
+
 
 
 
