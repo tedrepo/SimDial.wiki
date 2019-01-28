@@ -88,4 +88,8 @@ l  模板片段无须匹配：所有片段都标注为“否”，表示用户qu
 
 29. 使用 Rasa 构建天气查询机器人 https://www.jianshu.com/p/2efe23cf3712
 
+30 blue 计算方法:  https://github.com/bzantium/Natural-Language-Processing-with-TensorFlow/blob/master/ch10/bleu_score_example.ipynb
+
+
+
 
