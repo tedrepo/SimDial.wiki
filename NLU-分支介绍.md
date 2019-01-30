@@ -93,5 +93,31 @@ l  模板片段无须匹配：所有片段都标注为“否”，表示用户qu
 31 标注工具 介绍 https://github.com/mingx9527/Data_Label_Tools
 
 
+32. 中文日期提取：  https://ask.hellobi.com/blog/KennySayHi/12332
+
+                  https://blog.csdn.net/lilong117194/article/details/81212961
+
+     java 版：
+                https://blog.csdn.net/lzc4869/article/details/79528931
+
+                https://blog.csdn.net/hereiskxm/article/details/51941955
+     
+     scipy：  https://www.jianshu.com/p/709eae578336       http://www.atyun.com/27129.html
+
+     模型化 ner 系列 https://www.lookfor404.com/category/note/%E5%91%BD%E5%90%8D%E5%AE%9E%E4%BD%93%E8%AF%86%E5%88%AB/
+ 
+              https://www.jianshu.com/u/ba83fba00eef
+
+  33 指代消岐 ：   https://blog.csdn.net/blmoistawinde/article/details/81782971
+
+        在对话机器人上的应用 ： https://blog.csdn.net/blmoistawinde/article/details/81782992
+
+
+
+
+
+
+
+
 
 
