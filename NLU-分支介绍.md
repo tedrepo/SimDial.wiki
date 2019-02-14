@@ -113,6 +113,14 @@ l  模板片段无须匹配：所有片段都标注为“否”，表示用户qu
         在对话机器人上的应用 ： https://blog.csdn.net/blmoistawinde/article/details/81782992
 
 
+ 34. 深度：机器如何模仿人类的学习方式？
+   Memory-Augmented Neuaral Networks（MANN,《One-shot Learning with MemoryAugmented Neuaral Networks》）
+   https://www.leiphone.com/news/201609/dPooXkjsRTp76YjG.html
+   github:  https://github.com/snowkylin/ntm
+
+
+
+
 
 
 
