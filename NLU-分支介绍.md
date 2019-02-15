@@ -118,6 +118,10 @@ l  模板片段无须匹配：所有片段都标注为“否”，表示用户qu
    https://www.leiphone.com/news/201609/dPooXkjsRTp76YjG.html
    github:  https://github.com/snowkylin/ntm
 
+35 tf.nn.depthwise_conv2d如何实现深度卷积? https://blog.csdn.net/mao_xiao_feng/article/details/78003476
+     看普通的卷积，我们对卷积核每一个out_channel的两个通道分别和输入的两个通道做卷积相加，得到feature map的一个channel，而depthwise_conv2d卷积，我们对每一个对应的in_channel，分别卷积生成两个out_channel，所以获得的feature map的通道数量可以用in_channel* channel_multiplier来表达，这个channel_multiplier，就可以理解为卷积核的第四维。
+     
+
 
 
 
