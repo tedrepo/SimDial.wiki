@@ -1,0 +1,41 @@
+bot ui docs： https://docs.botui.org/guide.html#actions
+
+bot ui 使用自定义的style： http://unlockcampus.org/code/tutoring/botui-demo
+
+bot ui 的替代方案 ： https://www.producthunt.com/alternatives/botui
+
+jquery中iframe页面给父页面元素赋值  https://love-66521.iteye.com/blog/1611859
+
+可拖动的左右滑动卡片代码  http://www.dmaku.com/jquery-1307.html
+
+Vue之网易云音乐PC版轮播图的实现  https://rain120.github.io/2018/06/25/netease-slider/
+
+Vue之网易云音乐横向菜单的实现 https://rain120.github.io/2018/06/30/horizontal-menu/
+
+小卡片左右滑动的实现 https://segmentfault.com/a/1190000014698623
+
+vue-concise-slider  https://warpcgd.github.io/vue-concise-slider/guide.html#quick-start
+
+安利：vue 好用的拖拽排序组件 https://juejin.im/post/5b597162e51d4518f5441908
+
+基于Vue实现拖拽效果 : https://segmentfault.com/a/1190000014572113
+
+vue.js jquery如何混用  https://segmentfault.com/q/1010000007727313
+
+vue.js  文档 https://cn.vuejs.org/v2/guide/components-slots.html
+
+promise 介绍: http://es6.ruanyifeng.com/#docs/promise
+
+javascript module 的 规则 export default、 import： http://es6.ruanyifeng.com/#docs/module
+
+
+
+
+
+
+
+
+
+
+
+
