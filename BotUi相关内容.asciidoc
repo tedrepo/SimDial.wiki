@@ -29,8 +29,40 @@ promise 介绍: http://es6.ruanyifeng.com/#docs/promise
 javascript module 的 规则 export default、 import： http://es6.ruanyifeng.com/#docs/module
 
 
+Vue的安装及使用快速入门 (含有webpack) ： https://baijiahao.baidu.com/s?id=1621989444415819861&wfr=spider&for=pc
+
+Vue2.0 新手入门 — 从环境搭建到发布  http://www.runoob.com/w3cnote/vue2-start-coding.html
+
+webpack入坑之旅（五）加载vue单文件组件 https://blog.guowenfh.com/2016/03/25/vue-webpack-05-vue/
+
+vue项目导入外部css样式和js文件 https://blog.csdn.net/xiejunna/article/details/54943957
+
+在 Vue 中使用 jsPlumb 的简单 Tutorial： https://zhuanlan.zhihu.com/p/41808577
+
+从零开始搭建一个简单的基于webpack的vue开发环境： https://segmentfault.com/a/1190000012789253?utm_source=tag-newest
+
+抛开vue-cli，一步步搭建vue+webpack环境 ：  https://www.jianshu.com/p/e735e67de774
+
+https://github.com/easonyq/vue-template
+
+https://github.com/Yapril/vue-nocli
+
+vue jsplumb的基础使用 https://www.jianshu.com/p/260dceb40da9
+
+jsPlumb 与 vue 学习总结： https://zhuanlan.zhihu.com/p/43642654
+
+jsPlumb小Demo ： https://blog.csdn.net/qing_huan_wei_er/article/details/72764148
+
+Vue 中如何引入第三方 JS 库 https://www.cnblogs.com/sxz2008/p/8245282.html
+
+vue jsplumb的基础使用 https://www.jianshu.com/p/260dceb40da9
+
+flowchart github ： https://github.com/leinue/jQueryWithPHP/blob/master/flowchart/index.html
+
+vue jsplumb的基础使用 ： https://blog.csdn.net/weixin_34092370/article/details/87070923
 
 
+基于vue的jsplumb，支持拖拽生成节点，节点双击展示更多信息，节点连线，删除节点，删除连线，重绘连接图，当前页面刷新连接图，根据json画连接图等功能： https://segmentfault.com/a/1190000016266087
 
 
 
