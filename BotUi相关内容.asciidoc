@@ -71,6 +71,12 @@ javascript基础修炼(4)——UMD规范的代码推演 https://blog.51cto.com/1
 div css布局中CSS图片大小自动按比例等比例缩小图片不变形解决技巧 http://www.divcss5.com/wenji/w632.shtml
 
 
+OpenAI Gym构建自定义强化学习环境 https://blog.csdn.net/extremebingo/article/details/80867486
+
+强化学习环境：Gym本地库中添加自己编写的环境： https://blog.csdn.net/u011254180/article/details/88221426
+
+https://blog.csdn.net/u011254180/article/category/8257177
+
 
 
 
