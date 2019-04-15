@@ -64,6 +64,11 @@ vue jsplumb的基础使用 ： https://blog.csdn.net/weixin_34092370/article/det
 
 基于vue的jsplumb，支持拖拽生成节点，节点双击展示更多信息，节点连线，删除节点，删除连线，重绘连接图，当前页面刷新连接图，根据json画连接图等功能： https://segmentfault.com/a/1190000016266087
 
+javascript基础修炼(4)——UMD规范的代码推演 https://blog.51cto.com/13869008/2163409
+
+说明与比较：new Vue() 和 export default {} https://www.cnblogs.com/ppJuan/p/7151000.html
+
+div css布局中CSS图片大小自动按比例等比例缩小图片不变形解决技巧 http://www.divcss5.com/wenji/w632.shtml
 
 
 
