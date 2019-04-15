@@ -78,6 +78,17 @@ OpenAI Gym构建自定义强化学习环境 https://blog.csdn.net/extremebingo/a
 https://blog.csdn.net/u011254180/article/category/8257177
 
 
+caffe im2col 详解 https://blog.csdn.net/mrhiuser/article/details/52672824
+
+维特比算法viterbi的简单实现 python版 https://blog.csdn.net/youfefi/article/details/74276546
+
+EM算法过程推导： https://blog.csdn.net/u011332699/article/details/78570635
+
+】EM算法详细推导和讲解： https://www.cnblogs.com/bigmoyan/p/4550375.html
+
+【深度学习基础】：最大似然(ML)估计、贝叶斯估计、最大后验(MAP)估计  https://blog.csdn.net/bqw18744018044/article/details/81480886
+
+【机器学习】EM算法详细推导和讲解 https://www.cnblogs.com/yymn/p/4769736.html
 
 
 
