@@ -91,5 +91,57 @@ EM算法过程推导： https://blog.csdn.net/u011332699/article/details/7857063
 【机器学习】EM算法详细推导和讲解 https://www.cnblogs.com/yymn/p/4769736.html
 
 
+[译] 用 Flask 和 Vue.js 开发一个单页面应用 https://juejin.im/post/5c1f7289f265da612e28a214
+
+https://github.com/xitu/gold-miner/blob/master/TODO1/developing-a-single-page-app-with-flask-and-vuejs.md
+
+Vue.js 结合bootstrap 前端实现分页效果 https://blog.csdn.net/yiershan1314/article/details/60963748
+
+使用Bootstrap + Vue.js实现 添加删除数据: https://www.cnblogs.com/hezihao/p/6445840.html
+
+基于Vue2.0+Vue-router构建一个简单的单页应用: https://www.cnblogs.com/fozero/p/6185492.html
+
+https://github.com/fozero/vue-vuerouter-demo/blob/master/src/components/Home.vue
+
+vue-router 基本使用: https://www.cnblogs.com/SamWeb/p/6610733.html
+
+Vue-router 学习笔记: https://www.jianshu.com/p/06d08ea39e31
+
+使用Bootstrap + Vue.js实现表格的动态展示、新增和删除: https://www.jianshu.com/p/de17fde94bb3
+
+https://github.com/louie-001/table_vue/blob/master/self.louie.vue_table.html
+
+Vue和Bootstrap的整合之路: https://www.cnblogs.com/vikings-blog/p/7098038.html
+
+Bootstrap-vue — Vue.js 与 Bootstrap 的快速集成实现 https://www.oschina.net/news/91656
+
+vue.js+boostrap最佳实践 http://www.cnblogs.com/st-leslie/p/5516871.html
+
+vue.js下bootstarp的modal滚动条问题 https://blog.csdn.net/zhihang19941024/article/details/79468740
+
+
+[HTML+Bootstrap+CSS+Vue.js] 利用v-for循环、modal模态框、datetime控件添加起止时间记录，要求简单验证输入的时间格式 https://blog.csdn.net/weixin_43642751/article/details/83993116
+
+[译]怎样在Vue.js中使用jquery插件 https://www.cnblogs.com/handoing/p/5866830.html
+
+jsplumb插件学习--在Vue中的简单实用 https://blog.csdn.net/qq_35366269/article/details/83652863
+
+在vue项目中jsPlumb制作流程图，拖拽复制使用 jquery 和 jquery UI https://segmentfault.com/a/1190000017261136
+
+vue jsplumb的基础使用 https://blog.csdn.net/weixin_34092370/article/details/87070923
+
+Vue 项目中使用 jsPlumb http://www.mamicode.com/info-detail-1904133.html
+
+jsplumb+dragable+vue(二) https://segmentfault.com/a/1190000016267424
+
+vue jsplumb的基础使用 https://www.jianshu.com/p/260dceb40da9
+
+在vue项目中jsPlumb制作流程图，拖拽复制使用 jquery 和 jquery UI https://segmentfault.com/a/1190000017261136
+
+jsPlumb 与 vue 学习总结 https://zhuanlan.zhihu.com/p/43642654
+
+jsplumb+dragable+vue(一) https://segmentfault.com/a/1190000016266087
+
+在 Vue 中使用 jsPlumb 的简单 Tutorial https://zhuanlan.zhihu.com/p/41808577
 
 
