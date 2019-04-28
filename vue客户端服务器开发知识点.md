@@ -1,5 +1,9 @@
 [译] 用 Flask 和 Vue.js 开发一个单页面应用  https://juejin.im/post/5c1f7289f265da612e28a214
 
+[译] 使用 Stripe, Vue.js 和 Flask 接受付款 https://juejin.im/post/5c3bed42f265da615064aacb
+
+route link 的使用 ：to=“`/path/:id`” 的使用方法  以及 this.$router.push({ path: '/' }); 的页面跳转方法
+
 基于vue2.0+vuex+localStorage+sass+webpack，实现一个本地存储的记事本。兼容PC端和移动端。 https://github.com/lin-xin/notepad
 
 https://github.com/testdrivenio/flask-vue-crud
