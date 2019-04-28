@@ -1,3 +1,10 @@
+A scalable Keras + deep learning REST API： https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/
+
+Building a simple Keras + deep learning REST API  https://blog.keras.io/building-a-simple-keras-deep-learning-rest-api.html
+
+教程 | 如何使用Keras、Redis、Flask和Apache把深度学习模型部署到生产环境？  https://mp.weixin.qq.com/s/Zo1iBzAY1dBAa2pRTf-BbA
+
+
 [译] 用 Flask 和 Vue.js 开发一个单页面应用  https://juejin.im/post/5c1f7289f265da612e28a214
 
 [译] 使用 Stripe, Vue.js 和 Flask 接受付款 https://juejin.im/post/5c3bed42f265da615064aacb
