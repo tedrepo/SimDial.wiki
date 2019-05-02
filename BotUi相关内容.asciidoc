@@ -144,4 +144,6 @@ jsplumb+dragable+vue(一) https://segmentfault.com/a/1190000016266087
 
 在 Vue 中使用 jsPlumb 的简单 Tutorial https://zhuanlan.zhihu.com/p/41808577
 
+5分钟带你入门vuex（vue状态管理） https://baijiahao.baidu.com/s?id=1618794879569468435&wfr=spider&for=pc
 
+store 相对上面更加规范的写法： VueJS中学习使用Vuex详解 https://segmentfault.com/a/1190000015782272
