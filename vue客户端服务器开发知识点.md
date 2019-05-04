@@ -93,7 +93,7 @@ Flask Vue.js全栈开发教程系列 http://www.madmalls.com/blog/post/latest-co
 
 解决刷新页面vuex store中数据丢失的问题 https://www.cnblogs.com/mica/p/10756872.html
 
-实例 - Vue 单页应用：记事本  https://www.jianshu.com/p/918f1b29374d
+实例 - Vue 单页应用：记事本 注意它的css 如何实现窗口自适应的  https://www.jianshu.com/p/918f1b29374d
 
 [HTML+Bootstrap+CSS+Vue.js] 利用v-for循环、modal模态框、datetime控件添加起止时间记录，要求简单验证输入的时间格式 https://blog.csdn.net/weixin_43642751/article/details/83993116
 
