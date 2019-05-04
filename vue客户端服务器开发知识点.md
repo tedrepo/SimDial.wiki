@@ -50,5 +50,43 @@ ECharts图表组件之简单关系图：如何轻松实现另类站点地图且�
 
 ECharts 实现人民的名义关系图谱 代码开源 http://www.cnblogs.com/emrys5/p/echart-relationship-map.html
 
+Vue Cli与BootStrap结合实现表格分页功能 https://www.zhangshengrong.com/p/8AaYYdda2z/
+
+详解windows下vue-cli及webpack 构建网站(二)导入bootstrap样式 https://www.zhangshengrong.com/p/bYXx64DaZj/
+
+详解windows下vue-cli及webpack 构建网站(三)使用组件 https://www.zhangshengrong.com/p/nDa93vwXjb/
+
+详解windows下vue-cli及webpack 构建网站(四) 路由vue-router的使用 https://www.zhangshengrong.com/p/wradrV8XBE/
 
 
+vue 学习 系列： https://www.cnblogs.com/liufei1983/category/1160183.html
+
+vue学习（一）项目搭建 项目文件夹安排 https://www.cnblogs.com/wzgj/p/9956335.html
+
+vue学习（二）模板页配置(bootstrap)   layout。vue 设置 https://www.cnblogs.com/wzgj/p/9956837.html
+
+vue学习（三）完善模板页(bootstrap+AdminLTE) https://www.cnblogs.com/wzgj/p/9957140.html
+
+vue学习（四）登陆、注册、首页模板页区分 https://www.cnblogs.com/wzgj/p/9968786.html
+
+使用Bootstrap + Vue.js实现表格的动态展示、新增和删除  https://www.jianshu.com/p/de17fde94bb3
+
+vue-cli,vue-axios登录注册实例 (后台flask实现，数据库sqlite3)并在iphone模拟器中运行  https://blog.csdn.net/u013055678/article/details/78550526
+
+vue-cli入门（四）——vue-resource登录注册实例  https://blog.csdn.net/yuanyuanispeak/article/details/73530628
+
+vue-cli——vue-resource登录注册实例 https://segmentfault.com/a/1190000009329619
+
+vue学习之路  https://segmentfault.com/blog/vueroad
+ 
+ vue学习路径 https://www.jianshu.com/u/5bf340f084bd
+
+vue从创建到完整的饿了么 https://segmentfault.com/u/dingshui/articles?sort=vote
+
+vue2+vuex+axios  https://blog.csdn.net/wandoumm/article/details/80257959
+
+👏vue后台管理框架👏  https://github.com/tedrepo/vue-framework-wz
+
+系列教程《一步步带你做vue后台管理框架》 http://www.cnblogs.com/herozhou/p/7434931.html
+
+Flask Vue.js全栈开发教程系列 http://www.madmalls.com/blog/post/latest-code/
