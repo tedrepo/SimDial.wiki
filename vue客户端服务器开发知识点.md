@@ -90,3 +90,16 @@ vue2+vuex+axios  https://blog.csdn.net/wandoumm/article/details/80257959
 系列教程《一步步带你做vue后台管理框架》 http://www.cnblogs.com/herozhou/p/7434931.html
 
 Flask Vue.js全栈开发教程系列 http://www.madmalls.com/blog/post/latest-code/
+
+解决刷新页面vuex store中数据丢失的问题 https://www.cnblogs.com/mica/p/10756872.html
+
+实例 - Vue 单页应用：记事本  https://www.jianshu.com/p/918f1b29374d
+
+[HTML+Bootstrap+CSS+Vue.js] 利用v-for循环、modal模态框、datetime控件添加起止时间记录，要求简单验证输入的时间格式 https://blog.csdn.net/weixin_43642751/article/details/83993116
+
+工具文档：http://doc.liangxinghua.com/
+
+vue全家桶： http://doc.liangxinghua.com/vue-family/1.html
+
+文章归档 (22) http://www.liangxinghua.com/article/archives/
+
