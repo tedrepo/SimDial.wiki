@@ -74,6 +74,12 @@ vue学习（四）登陆、注册、首页模板页区分 https://www.cnblogs.co
 
 vue-cli,vue-axios登录注册实例 (后台flask实现，数据库sqlite3)并在iphone模拟器中运行  https://blog.csdn.net/u013055678/article/details/78550526
 
+vue+vuex+axios做登录、注册页权限拦截: https://blog.csdn.net/doinb_6/article/details/81505641
+
+解决刷新页面vuex store中数据丢失的问题 : https://www.cnblogs.com/mica/p/10756872.html
+
+Vue中Vuex的详解与使用(简洁易懂的入门小实例) https://www.cnblogs.com/mica/p/10757965.html
+
 vue-cli入门（四）——vue-resource登录注册实例  https://blog.csdn.net/yuanyuanispeak/article/details/73530628
 
 vue-cli——vue-resource登录注册实例 https://segmentfault.com/a/1190000009329619
