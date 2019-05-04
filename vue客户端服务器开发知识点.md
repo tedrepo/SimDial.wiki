@@ -4,6 +4,7 @@ Building a simple Keras + deep learning REST API  https://blog.keras.io/building
 
 教程 | 如何使用Keras、Redis、Flask和Apache把深度学习模型部署到生产环境？  https://mp.weixin.qq.com/s/Zo1iBzAY1dBAa2pRTf-BbA
 
+使用Flask的蓝图(蓝本)来构建项目框架: https://blog.csdn.net/baifengqing/article/details/82383169
 
 [译] 用 Flask 和 Vue.js 开发一个单页面应用  https://juejin.im/post/5c1f7289f265da612e28a214
 
