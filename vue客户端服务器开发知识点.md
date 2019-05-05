@@ -110,3 +110,9 @@ vue全家桶： http://doc.liangxinghua.com/vue-family/1.html
 
 文章归档 (22) http://www.liangxinghua.com/article/archives/
 
+Flask后端实践 连载七 Flask使用redis数据库  https://blog.csdn.net/qq_22034353/article/details/89107062
+
+
+flask查询数据库信息使用redis做数据缓存的配置  https://blog.csdn.net/weixin_40612082/article/details/81126790
+
+
