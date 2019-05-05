@@ -115,4 +115,6 @@ Flask后端实践 连载七 Flask使用redis数据库  https://blog.csdn.net/qq_
 
 flask查询数据库信息使用redis做数据缓存的配置  https://blog.csdn.net/weixin_40612082/article/details/81126790
 
+bootstrap模态框手动开启关闭与设置点击外部不关闭  https://www.cnblogs.com/qlqwjy/p/7491054.html
 
+vue框架(三)_vue引入jquery、bootstrap  （实验这个有效了）： https://www.cnblogs.com/hedeyong/p/7864842.html
