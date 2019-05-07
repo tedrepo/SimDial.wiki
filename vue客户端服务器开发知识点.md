@@ -121,3 +121,18 @@ vue框架(三)_vue引入jquery、bootstrap  （实验这个有效了）： https
 
 
 vue做出可搜索下拉框 http://www.php.cn/js-tutorial-401446.html
+
+
+ vue学习笔记四：在vue项目里面使用mock数据  https://blog.csdn.net/fiona_lms/article/category/7494712
+
+vue-cli项目中使用全局过滤器及传参  https://blog.csdn.net/weixin_42018790/article/category/7747479
+
+Vue中localstorage和sessionstorage的使用规范  https://yq.aliyun.com/articles/610021
+
+vue.js仿微信聊天窗口展示组件 https://www.jianshu.com/p/0faf8e78d0a5
+
+https://cloud.tencent.com/developer/chapter/18056
+
+自定义简易vue抽屉组件 https://blog.csdn.net/weixin_38684316/article/details/85910446
+
+匠心打造Vue侧滑菜单组件 https://segmentfault.com/a/1190000012472637
