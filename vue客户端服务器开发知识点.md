@@ -158,3 +158,5 @@ https://blog.csdn.net/qq_22034353/article/category/8759477
 http://www.liangxinghua.com/article/archives/
 
 https://www.jianshu.com/p/0faf8e78d0a5
+
+vue2.0以上版本安装sass(scss): https://www.cnblogs.com/sdcs/p/9104474.html
