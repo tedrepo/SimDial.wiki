@@ -136,3 +136,25 @@ https://cloud.tencent.com/developer/chapter/18056
 自定义简易vue抽屉组件 https://blog.csdn.net/weixin_38684316/article/details/85910446
 
 匠心打造Vue侧滑菜单组件 https://segmentfault.com/a/1190000012472637
+
+vue全局使用axios的方法:  https://segmentfault.com/a/1190000013128858?utm_source=tag-newest
+
+vue+jsPlumb+vuex+axios 实现工作流基础模板:  https://www.h3399.cn/201809/618765.html
+
+vue2.0 侧滑菜单栏:  https://blog.csdn.net/qq_27717857/article/details/79567332
+
+三 Vue 计算属性(computed)与侦听器(watch):  https://www.jianshu.com/p/6a1a4b61a7f6
+
+Vue 组件间通信方法汇总: https://www.jianshu.com/p/4cb9353d17dd
+
+Vue中Vuex的详解与使用(简洁易懂的入门小实例) https://www.cnblogs.com/mica/p/10757965.html
+
+解决刷新页面vuex store中数据丢失的问题 . https://www.cnblogs.com/mica/p/10756872.html
+
+https://blog.csdn.net/fiona_lms/article/category/7494712
+
+https://blog.csdn.net/qq_22034353/article/category/8759477
+
+http://www.liangxinghua.com/article/archives/
+
+https://www.jianshu.com/p/0faf8e78d0a5
