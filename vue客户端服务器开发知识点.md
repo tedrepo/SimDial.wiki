@@ -162,3 +162,5 @@ https://www.jianshu.com/p/0faf8e78d0a5
 vue2.0以上版本安装sass(scss): https://www.cnblogs.com/sdcs/p/9104474.html
 
 javascript event（事件对象）详解：  https://www.cnblogs.com/fireporsche/p/6239298.html
+
+在网页中实现minimap效果： https://juejin.im/post/5c6a61cfe51d457f963d3e54
