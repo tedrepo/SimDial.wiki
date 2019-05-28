@@ -166,3 +166,6 @@ javascript event（事件对象）详解：  https://www.cnblogs.com/fireporsche
 在网页中实现minimap效果： https://juejin.im/post/5c6a61cfe51d457f963d3e54
 
 win10下安装redis 以及开启服务器端和客户端  https://www.cnblogs.com/W-Yentl/p/7831671.html
+
+python redis存储对象 ： https://www.520pf.cn/article/150.html
+
