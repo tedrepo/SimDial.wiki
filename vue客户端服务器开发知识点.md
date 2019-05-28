@@ -164,3 +164,5 @@ vue2.0以上版本安装sass(scss): https://www.cnblogs.com/sdcs/p/9104474.html
 javascript event（事件对象）详解：  https://www.cnblogs.com/fireporsche/p/6239298.html
 
 在网页中实现minimap效果： https://juejin.im/post/5c6a61cfe51d457f963d3e54
+
+win10下安装redis 以及开启服务器端和客户端  https://www.cnblogs.com/W-Yentl/p/7831671.html
