@@ -15,8 +15,11 @@ python实现Redis的订阅与发布（接收到的消息type为subscribe）https
 
 python【第十一篇】消息队列RabbitMQ、缓存数据库Redis: https://www.cnblogs.com/zingp/p/5964291.html
 
+python中利用redis构建任务队列(queue)  https://www.cnblogs.com/arkenstone/p/7813551.html
 
+Python多进程执行Redis优先级队列任务:  https://www.jianshu.com/p/d0909defc8a6
 
+python多进程并发redis: https://www.cnblogs.com/xiating/p/8252866.html
 
 A scalable Keras + deep learning REST API： https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/
 
