@@ -1,3 +1,14 @@
+用Node和Express4创建RESTful API中文简易教程：   https://www.ctolib.com/topics-80583.html
+
+node里exports的用法  https://blog.csdn.net/chijiajing/article/details/83147965
+
+Node.js Express 框架   https://www.runoob.com/nodejs/nodejs-express-framework.html
+
+Node.js GET/POST请求   https://www.runoob.com/nodejs/node-js-get-post.html
+
+
+
+
 A scalable Keras + deep learning REST API： https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/
 
 Building a simple Keras + deep learning REST API  https://blog.keras.io/building-a-simple-keras-deep-learning-rest-api.html
