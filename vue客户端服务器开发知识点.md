@@ -7,6 +7,15 @@ Node.js Express 框架   https://www.runoob.com/nodejs/nodejs-express-framework.
 Node.js GET/POST请求   https://www.runoob.com/nodejs/node-js-get-post.html
 
 
+Python -- Redis 发布订阅  https://www.cnblogs.com/bigberg/p/8298411.html
+
+python实现Redis的订阅与发布（接收到的消息type为subscribe）https://ask.csdn.net/questions/752180
+
+链接池和worker对象 实现的消息队列 ： https://blog.csdn.net/luoganttcc/article/details/81260015
+
+python【第十一篇】消息队列RabbitMQ、缓存数据库Redis: https://www.cnblogs.com/zingp/p/5964291.html
+
+
 
 
 A scalable Keras + deep learning REST API： https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/
