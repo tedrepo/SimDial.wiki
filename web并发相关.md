@@ -1,0 +1,44 @@
+python简单分布式demo ： https://www.cnblogs.com/alexkn/p/7581890.html
+
+纯手工打造分布式爬虫： https://www.cnblogs.com/qiyeboy/p/7016540.html
+
+Python全栈 Web（基于Flask框架的完整项目、项目搭建）：  https://yq.aliyun.com/articles/650951
+
+python——Web服务开发（一）Flask模块：  https://blog.csdn.net/sm9sun/article/details/80620251
+
+python——Web服务开发（二）分布式缓存：  https://blog.csdn.net/sm9sun/article/details/80627249
+
+python——asyncio模块实现协程、异步编程（一）：  https://blog.csdn.net/sm9sun/article/details/75395020
+
+python——asyncio模块实现协程、异步编程（二）： https://blog.csdn.net/sm9sun/article/details/75446875
+
+python——asyncio模块实现协程、异步编程（三）： https://blog.csdn.net/sm9sun/article/details/75449050
+
+Python实战：构建基于股票的量化交易系统：  https://juejin.im/book/5c7bcd6b6fb9a049a7128934/section/5c7bce75f265da2da408256c
+
+Nginx简单实现网站的负载均衡   https://www.cnblogs.com/alvin_xp/p/4161162.html
+
+选用的 设计模式：
+
+python设计模式之对象池模式：  http://dongweiming.github.io/python-object-pool.html
+
+业务代表模式：  https://www.runoob.com/design-pattern/business-delegate-pattern.html
+
+拦截过滤器模式：  https://www.runoob.com/design-pattern/intercepting-filter-pattern.html
+
+服务定位器模式：  https://www.runoob.com/design-pattern/service-locator-pattern.html
+
+传输对象模式：  https://www.runoob.com/design-pattern/transfer-object-pattern.html
+
+备忘录模式：  https://www.runoob.com/design-pattern/memento-pattern.html
+
+数据访问对象模式：  https://www.runoob.com/design-pattern/data-access-object-pattern.html
+
+组合实体模式：  https://www.runoob.com/design-pattern/composite-entity-pattern.html
+
+设计模式之美：Manager（管理器）：  https://www.cnblogs.com/gaochundong/p/design_pattern_manager.html
+
+一步一图，带你了解分布式架构的前世今生！：  https://juejin.im/post/5cfbd2fde51d45106b15fee9
+
+Python操作MongoDB看这一篇就够了：  https://cloud.tencent.com/developer/article/1151814
+
