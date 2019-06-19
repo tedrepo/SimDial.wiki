@@ -72,3 +72,20 @@ Flask + Celery 实战  https://www.jianshu.com/p/d55075240968
 
 python——Web服务开发（二）分布式缓存  https://blog.csdn.net/sm9sun/article/details/80627249
 
+多线程场景设计利器：分离方法的调用和执行——命令模式总结  https://www.cnblogs.com/kubixuesheng/p/10353809.html
+
+保存快照和撤销功能的实现方案——备忘录模式总结 https://www.cnblogs.com/kubixuesheng/p/10353325.html
+
+模式总结 https://www.cnblogs.com/kubixuesheng/category/661943.html    https://www.cnblogs.com/onepiece-andy/tag/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/
+
+
+上下文管理、线程池、redis订阅和发布  https://www.cnblogs.com/evilliu/articles/5724933.html
+
+大话设计模式Python实现-备忘录模式 https://www.cnblogs.com/onepiece-andy/p/python-memento-pattern.html
+
+
+建造者模式详解（都市异能版）https://www.cnblogs.com/zuoxiaolong/p/pattern16.html
+
+（十六）备忘录模式详解（都市异能版）  https://www.cnblogs.com/zuoxiaolong/p/pattern17.html
+
+备忘录模式与命令模式的结合  https://blog.csdn.net/xiheandroid/article/details/18350509
