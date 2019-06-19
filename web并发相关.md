@@ -42,3 +42,33 @@ python设计模式之对象池模式：  http://dongweiming.github.io/python-obj
 
 Python操作MongoDB看这一篇就够了：  https://cloud.tencent.com/developer/article/1151814
 
+python简单分布式demo  https://www.cnblogs.com/alexkn/p/7581890.html
+
+springboot集成grpc  https://www.cnblogs.com/television/p/9454096.html
+
+微服务初试---python grpc  http://www.javabin.cn/2018/grpc_start.html
+
+python 微服务方案  https://blog.csdn.net/nicajonh/article/details/79977300
+
+微服务实战协议篇之REST  https://www.jianshu.com/p/524eb9572a18
+
+『Microservices & Nameko』Python 微服务实践  https://blog.csdn.net/zhoulei124/article/details/88994394
+
+Nameko中文文档(翻译)  https://blog.csdn.net/hlg1995/article/details/84578095
+
+python微服务设计  https://blog.csdn.net/wind_602/article/details/78863955
+
+一次flask+redis的微服务实战  https://www.jianshu.com/p/f2ccaeaa62af
+
+flask和vue前后端分离项目部署  https://blog.csdn.net/qq_24472235/article/details/86655164
+
+一步一图搭建-分布式服务器部署之mysql集群-主从复制与读写分离  https://blog.csdn.net/qq_23184291/article/details/78437816
+
+原 高并发服务器学习笔记之   https://blog.csdn.net/mumufan05/article/category/7895316
+
+Flask + Celery 实战  https://www.jianshu.com/p/d55075240968
+
+【Celery】python分布式框架基础  https://www.jianshu.com/p/8d873a52a25d
+
+python——Web服务开发（二）分布式缓存  https://blog.csdn.net/sm9sun/article/details/80627249
+
